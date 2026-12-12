@@ -18,11 +18,18 @@ Cameras added or removed on NanoNVR are added or removed in Home Assistant too.
 
 ## Installation
 
-With [HACS](https://hacs.xyz/): add this repository as a custom repository (type: Integration),
-install NanoNVR, and restart Home Assistant.
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=mancontr&repository=nanonvr-hass-integration&category=integration)
 
-By hand: copy `custom_components/nanonvr` into the `custom_components` folder of your
-Home Assistant config, and restart it.
+1. Click the button above, or open *Settings → Marketplace*, and from its ⋮ menu
+   → **Custom repositories** add `https://github.com/mancontr/nanonvr-hass-integration`
+   as an **Integration**.
+2. Download **NanoNVR** in the Marketplace, and restart Home Assistant.
+
+To install manually instead, copy `custom_components/nanonvr` into the `custom_components`
+folder of your Home Assistant config, and restart it.
+
+The Marketplace is built into Home Assistant since 2026.11. On older versions
+the button does not work: add the custom repository from HACS instead.
 
 ## Setup
 
