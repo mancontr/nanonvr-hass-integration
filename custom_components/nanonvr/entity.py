@@ -29,7 +29,7 @@ class NanoNVRCameraEntity(CoordinatorEntity[NanoNVRCoordinator]):
             name=camera.name,
             manufacturer=MANUFACTURER,
             model="Camera",
-            via_device=(DOMAIN, coordinator.info.id),
+            via_device_id=coordinator.server_device_id,
         )
 
     @property

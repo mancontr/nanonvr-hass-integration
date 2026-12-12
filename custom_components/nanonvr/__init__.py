@@ -40,7 +40,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: NanoNVRConfigEntry) -> b
 
     # The server is the parent of every camera
     addon_slug = entry.data.get(CONF_ADDON_SLUG)
-    dr.async_get(hass).async_get_or_create(
+    server_device = dr.async_get(hass).async_get_or_create(
         config_entry_id=entry.entry_id,
         identifiers={(DOMAIN, info.id)},
         manufacturer=MANUFACTURER,
@@ -51,6 +51,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: NanoNVRConfigEntry) -> b
             f"homeassistant://hassio/ingress/{addon_slug}" if addon_slug else client.url
         ),
     )
+    coordinator.server_device_id = server_device.id
     coordinator.async_remove_stale_devices()
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)

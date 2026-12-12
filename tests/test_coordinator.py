@@ -104,6 +104,12 @@ async def test_stream(hass: HomeAssistant) -> None:
             return {ident for d in entries for _, ident in d.identifiers}
 
         assert device_ids() == {"server-1", "cam-1", "cam-2"}
+        registry = dr.async_get(hass)
+        devices = {
+            ident: d for d in dr.async_entries_for_config_entry(registry, entry.entry_id)
+            for _, ident in d.identifiers
+        }
+        assert devices["cam-1"].via_device_id == devices["server-1"].id
         conn.put_nowait(CameraRemovedMessage("cam-2"))
         await hass.async_block_till_done()
         assert device_ids() == {"server-1", "cam-1"}

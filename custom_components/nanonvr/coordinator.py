@@ -48,6 +48,8 @@ class NanoNVRCoordinator(DataUpdateCoordinator[dict[str, Camera]]):
         self.client = client
         self.info = info
         self._event_listeners: list[Callable[[Event], None]] = []
+        # Registry id of the server device, parent of the cameras (set on setup)
+        self.server_device_id: str | None = None
 
     async def _async_update_data(self) -> dict[str, Camera]:
         try:
