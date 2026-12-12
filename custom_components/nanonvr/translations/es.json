@@ -1,0 +1,77 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar con NanoNVR",
+        "description": "Introduce la dirección de tu servidor NanoNVR y su token. Encontrarás el token en su fichero de configuración (nanonvr.yml, en server.token), o puedes fijarlo con la variable de entorno NANONVR_TOKEN.",
+        "data": {
+          "url": "URL",
+          "token": "Token"
+        },
+        "data_description": {
+          "url": "La dirección del interfaz web, como http://192.168.1.10:3000",
+          "token": "El token del servidor NanoNVR"
+        }
+      },
+      "hassio_confirm": {
+        "title": "Complemento NanoNVR",
+        "description": "¿Quieres configurar la integración NanoNVR con el complemento {addon}?"
+      },
+      "reauth_confirm": {
+        "title": "Nuevo token de NanoNVR",
+        "description": "NanoNVR en {url} ha rechazado el token. Introduce el actual.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se pudo conectar",
+      "invalid_auth": "Token no válido",
+      "unknown": "Error inesperado"
+    },
+    "abort": {
+      "already_configured": "Este servidor NanoNVR ya está configurado",
+      "reauth_successful": "Se ha actualizado el token",
+      "wrong_server": "Esa dirección pertenece a otro servidor NanoNVR",
+      "cannot_connect": "No se pudo conectar",
+      "invalid_auth": "Token no válido",
+      "unknown": "Error inesperado"
+    }
+  },
+  "entity": {
+    "button": {
+      "capture": {
+        "name": "Capturar"
+      }
+    },
+    "event": {
+      "event": {
+        "name": "Evento",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "motion": "Movimiento",
+              "capture": "Captura"
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "last_event": {
+        "name": "Último evento"
+      }
+    },
+    "sensor": {
+      "recording_status": {
+        "name": "Estado de la grabación",
+        "state": {
+          "idle": "Parada",
+          "recording": "Grabando",
+          "connecting": "Conectando"
+        }
+      }
+    }
+  }
+}

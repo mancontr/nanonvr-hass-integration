@@ -1,0 +1,14 @@
+{
+  "domain": "nanonvr",
+  "name": "NanoNVR",
+  "codeowners": [
+    "@mancontr"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/mancontr/nanonvr-hass-integration",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/mancontr/nanonvr-hass-integration/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

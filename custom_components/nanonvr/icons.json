@@ -1,0 +1,28 @@
+{
+  "entity": {
+    "button": {
+      "capture": {
+        "default": "mdi:camera-iris"
+      }
+    },
+    "event": {
+      "event": {
+        "default": "mdi:motion-sensor"
+      }
+    },
+    "image": {
+      "last_event": {
+        "default": "mdi:image-search"
+      }
+    },
+    "sensor": {
+      "recording_status": {
+        "default": "mdi:record-rec",
+        "state": {
+          "idle": "mdi:stop-circle-outline",
+          "connecting": "mdi:lan-pending"
+        }
+      }
+    }
+  }
+}

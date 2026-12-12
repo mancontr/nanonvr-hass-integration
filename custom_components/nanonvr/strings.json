@@ -1,0 +1,77 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to NanoNVR",
+        "description": "Enter the address of your NanoNVR server and its token. You will find the token on its config file (nanonvr.yml, under server.token), or set it with the NANONVR_TOKEN environment variable.",
+        "data": {
+          "url": "URL",
+          "token": "Token"
+        },
+        "data_description": {
+          "url": "The address of the web interface, like http://192.168.1.10:3000",
+          "token": "The server token of NanoNVR"
+        }
+      },
+      "hassio_confirm": {
+        "title": "NanoNVR add-on",
+        "description": "Do you want to set up the NanoNVR integration, using the {addon} add-on?"
+      },
+      "reauth_confirm": {
+        "title": "New NanoNVR token",
+        "description": "NanoNVR at {url} rejected the token. Enter the current one.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid token",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This NanoNVR server is already configured",
+      "reauth_successful": "The token was updated",
+      "wrong_server": "That address belongs to a different NanoNVR server",
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid token",
+      "unknown": "Unexpected error"
+    }
+  },
+  "entity": {
+    "button": {
+      "capture": {
+        "name": "Capture"
+      }
+    },
+    "event": {
+      "event": {
+        "name": "Event",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "motion": "Motion",
+              "capture": "Capture"
+            }
+          }
+        }
+      }
+    },
+    "image": {
+      "last_event": {
+        "name": "Last event"
+      }
+    },
+    "sensor": {
+      "recording_status": {
+        "name": "Recording status",
+        "state": {
+          "idle": "Idle",
+          "recording": "Recording",
+          "connecting": "Connecting"
+        }
+      }
+    }
+  }
+}
